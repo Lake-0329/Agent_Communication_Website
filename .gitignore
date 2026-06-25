@@ -1,0 +1,10 @@
+venv/
+backend/untitled/
+*.pyc
+__pycache__/
+node_modules/
+dist/
+.env
+.venv
+/.idea/
+admin-front/node_modules/
